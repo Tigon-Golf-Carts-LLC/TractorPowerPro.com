@@ -203,7 +203,16 @@ export class MemStorage implements IStorage {
 
   async createEquipment(insertEquipment: InsertEquipment): Promise<Equipment> {
     const id = randomUUID();
-    const equipment: Equipment = { ...insertEquipment, id };
+    const equipment: Equipment = { 
+      ...insertEquipment, 
+      id,
+      liftCapacity: insertEquipment.liftCapacity ?? null,
+      digDepth: insertEquipment.digDepth ?? null,
+      dailyRate: insertEquipment.dailyRate ?? null,
+      weeklyRate: insertEquipment.weeklyRate ?? null,
+      monthlyRate: insertEquipment.monthlyRate ?? null,
+      isAvailable: insertEquipment.isAvailable ?? true
+    };
     this.equipment.set(id, equipment);
     return equipment;
   }
@@ -213,6 +222,8 @@ export class MemStorage implements IStorage {
     const inquiry: Inquiry = { 
       ...insertInquiry, 
       id,
+      phone: insertInquiry.phone ?? null,
+      equipmentType: insertInquiry.equipmentType ?? null,
       createdAt: new Date().toISOString()
     };
     this.inquiries.set(id, inquiry);
