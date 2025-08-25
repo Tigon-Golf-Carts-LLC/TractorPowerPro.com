@@ -215,7 +215,6 @@ export default function Contact() {
                               </SelectTrigger>
                             </FormControl>
                             <SelectContent>
-                              <SelectItem value="">Select Equipment Type</SelectItem>
                               <SelectItem value="skid-steer">Skid Steer Loader</SelectItem>
                               <SelectItem value="backhoe">Backhoe Loader</SelectItem>
                               <SelectItem value="excavator">Mini Excavator</SelectItem>
