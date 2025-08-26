@@ -8,11 +8,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           <div>
-            <div className="mb-6">
+            <div>
               <img 
                 src={logoImage} 
                 alt="Tractor Power Pro" 
-                className="h-30 w-auto mb-2"
+                className="h-30 w-auto"
               />
               <p className="text-gray-400 text-sm">Equipment Specialists</p>
             </div>
