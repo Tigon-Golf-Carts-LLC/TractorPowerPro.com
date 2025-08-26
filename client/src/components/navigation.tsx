@@ -26,7 +26,7 @@ export default function Navigation() {
             <img 
               src={logoImage} 
               alt="Tractor Power Pro" 
-              className="h-12 w-auto"
+              className="h-[25px] w-auto"
             />
           </Link>
 
