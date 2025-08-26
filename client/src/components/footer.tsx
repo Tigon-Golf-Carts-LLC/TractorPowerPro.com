@@ -1,6 +1,6 @@
 import { Link } from "wouter";
-import { Tractor } from "lucide-react";
 import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
+import logoImage from "@assets/Tractor Power Pro_1756212148501.png";
 
 export default function Footer() {
   return (
@@ -8,12 +8,13 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           <div>
-            <div className="flex items-center space-x-3 mb-6">
-              <Tractor className="text-brand-orange text-2xl" />
-              <div>
-                <h3 className="text-xl font-heading font-bold">Tractor Power Pro</h3>
-                <p className="text-gray-400 text-sm">Equipment Specialists</p>
-              </div>
+            <div className="mb-6">
+              <img 
+                src={logoImage} 
+                alt="Tractor Power Pro" 
+                className="h-10 w-auto mb-2"
+              />
+              <p className="text-gray-400 text-sm">Equipment Specialists</p>
             </div>
             <p className="text-gray-400 mb-6">
               Your trusted partner for small and mid-size equipment solutions. Quality

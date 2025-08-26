@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, Phone, Tractor } from "lucide-react";
+import { Menu, Phone } from "lucide-react";
+import logoImage from "@assets/Tractor Power Pro_1756212148501.png";
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -21,16 +22,12 @@ export default function Navigation() {
     <header className="bg-white shadow-lg sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
-          <Link href="/" className="flex items-center space-x-3" data-testid="logo-link">
-            <Tractor className="text-brand-orange text-3xl" />
-            <div>
-              <h1 className="text-2xl font-heading font-bold text-brand-dark">
-                Tractor Power Pro
-              </h1>
-              <p className="text-sm text-steel-gray">
-                Small & Mid-Size Equipment Specialists
-              </p>
-            </div>
+          <Link href="/" className="flex items-center" data-testid="logo-link">
+            <img 
+              src={logoImage} 
+              alt="Tractor Power Pro" 
+              className="h-12 w-auto"
+            />
           </Link>
 
           <nav className="hidden md:flex space-x-8">
