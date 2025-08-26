@@ -12,7 +12,7 @@ export default function Footer() {
               <img 
                 src={logoImage} 
                 alt="Tractor Power Pro" 
-                className="h-30 w-auto"
+                className="h-20 w-auto"
               />
               <p className="text-gray-400 text-sm">Equipment Specialists</p>
             </div>
