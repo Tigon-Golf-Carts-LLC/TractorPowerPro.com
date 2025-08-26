@@ -3,7 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Phone } from "lucide-react";
-import logoImage from "@assets/Tractor Power Pro_1756212148501.png";
+import logoImage from "@assets/Tractor Power Pro (2)_1756212554806.png";
 
 export default function Navigation() {
   const [location] = useLocation();

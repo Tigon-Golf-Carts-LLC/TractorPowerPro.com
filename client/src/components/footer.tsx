@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
-import logoImage from "@assets/Tractor Power Pro_1756212148501.png";
+import logoImage from "@assets/Tractor Power Pro (2)_1756212554806.png";
 
 export default function Footer() {
   return (
