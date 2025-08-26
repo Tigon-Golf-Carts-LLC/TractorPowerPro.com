@@ -3,16 +3,17 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Search, Phone } from "lucide-react";
 import { Link } from "wouter";
+import heroImage from "@assets/a-photograph-of-a-bright-yellow-tigon-sk_e8EVPyW0RFOS8L0EnNGYKw_LK_CFIKFRsq-mUWj2L54Aw_1756213650318.jpeg";
 
 export default function Hero() {
   return (
-    <section className="relative bg-brand-dark text-white">
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-60"
-        style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')"
-        }}
-      />
+    <section className="relative bg-brand-dark text-white"
+      style={{
+        backgroundImage: `linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.8)), url(${heroImage})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat'
+      }}>
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>

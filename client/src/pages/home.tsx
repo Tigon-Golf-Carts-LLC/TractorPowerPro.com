@@ -9,6 +9,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Calendar, Tag, Wrench, Truck, Star, CheckCircle } from "lucide-react";
 import { Link } from "wouter";
+import heroImage from "@assets/a-photograph-of-a-bright-yellow-tigon-sk_e8EVPyW0RFOS8L0EnNGYKw_LK_CFIKFRsq-mUWj2L54Aw_1756213650318.jpeg";
 
 export default function Home() {
   const { data: equipment, isLoading } = useQuery<Equipment[]>({

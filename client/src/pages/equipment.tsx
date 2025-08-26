@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Input } from "@/components/ui/input";
 import { Search } from "lucide-react";
+import heroImage from "@assets/a-photograph-of-a-compact-yellow-tigon-s_zf5iMkjWR0il1MKzPgp1og_LK_CFIKFRsq-mUWj2L54Aw_1756213650318.jpeg";
 
 export default function Equipment() {
   const { data: equipment, isLoading } = useQuery<Equipment[]>({
@@ -32,7 +33,13 @@ export default function Equipment() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-brand-dark text-white py-20">
+      <section className="bg-brand-dark text-white py-20 relative"
+        style={{
+          backgroundImage: `linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.8)), url(${heroImage})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat'
+        }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-5xl font-heading font-bold mb-6">

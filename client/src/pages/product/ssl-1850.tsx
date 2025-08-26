@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { CheckCircle, Phone, Mail, Calendar } from "lucide-react";
 import { Link } from "wouter";
+import heroImage from "@assets/a-photograph-of-a-bright-yellow-tigon-sk_sKvaosPwRj6vts3dZhA1PQ_P2z3fpvaQIisd8fvB3WTjw_1756213650319.jpeg";
 
 export default function SSL1850() {
   const { data: equipment, isLoading } = useQuery<Equipment>({
@@ -47,7 +48,13 @@ export default function SSL1850() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-brand-dark text-white py-16">
+      <section className="bg-brand-dark text-white py-16 relative"
+        style={{
+          backgroundImage: `linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.8)), url(${heroImage})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat'
+        }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <Badge className="bg-brand-orange text-white px-4 py-2 text-lg font-semibold mb-6">

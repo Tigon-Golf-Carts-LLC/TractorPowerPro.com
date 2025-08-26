@@ -6,6 +6,7 @@ import Footer from "@/components/footer";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle } from "lucide-react";
+import heroImage from "@assets/a-photograph-of-a-compact-yellow-tigon-s_zf5iMkjWR0il1MKzPgp1og_LK_CFIKFRsq-mUWj2L54Aw_1756213650318.jpeg";
 
 export default function Backhoes() {
   const { data: equipment, isLoading } = useQuery<Equipment[]>({
@@ -33,13 +34,13 @@ export default function Backhoes() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-brand-dark text-white py-20 relative">
-        <div 
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40"
-          style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')"
-          }}
-        />
+      <section className="bg-brand-dark text-white py-20 relative"
+        style={{
+          backgroundImage: `linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.8)), url(${heroImage})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat'
+        }}>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <Badge className="bg-steel-gray text-white px-4 py-2 text-lg font-semibold mb-6">
