@@ -35,7 +35,7 @@ export default function Navigation() {
               <Link
                 key={item.name}
                 href={item.href}
-                className={`font-medium transition-colors hover:text-brand-orange ${
+                className={`font-bold transition-colors hover:text-brand-orange ${
                   item.current ? "text-brand-orange" : "text-brand-dark"
                 }`}
                 data-testid={`nav-${item.name.toLowerCase().replace(" ", "-")}`}
@@ -75,7 +75,7 @@ export default function Navigation() {
                     <Link
                       key={item.name}
                       href={item.href}
-                      className={`font-medium transition-colors hover:text-brand-orange ${
+                      className={`font-bold transition-colors hover:text-brand-orange ${
                         item.current ? "text-brand-orange" : "text-brand-dark"
                       }`}
                       onClick={() => setIsOpen(false)}
