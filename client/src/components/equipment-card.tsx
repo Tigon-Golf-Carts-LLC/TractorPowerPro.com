@@ -2,11 +2,24 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { type Equipment } from "@shared/schema";
+import { Link } from "wouter";
 
 interface EquipmentCardProps {
   equipment: Equipment;
   onViewDetails?: (equipment: Equipment) => void;
 }
+
+const getProductUrl = (equipment: Equipment) => {
+  const urlMap: { [key: string]: string } = {
+    "1": "/product/ssl-1850",
+    "2": "/product/ssl-3500", 
+    "3": "/product/ssl-2800",
+    "4": "/product/bhl-4200",
+    "5": "/product/bhl-3200",
+    "6": "/product/bhl-5500"
+  };
+  return urlMap[equipment.id] || `/product/${equipment.id}`;
+};
 
 export default function EquipmentCard({ equipment, onViewDetails }: EquipmentCardProps) {
   const specifications = JSON.parse(equipment.specifications);
@@ -96,11 +109,13 @@ export default function EquipmentCard({ equipment, onViewDetails }: EquipmentCar
         )}
         
         <Button
-          onClick={() => onViewDetails?.(equipment)}
+          asChild
           className="w-full bg-brand-orange hover:bg-orange-600 text-white py-3 font-semibold transition-colors"
           data-testid={`view-details-button-${equipment.id}`}
         >
-          View Details
+          <Link href={getProductUrl(equipment)}>
+            View Details
+          </Link>
         </Button>
       </CardContent>
     </Card>
